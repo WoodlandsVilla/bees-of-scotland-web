@@ -1,0 +1,34 @@
+# Beachlannair
+
+> A calm hive log and practical field guide for small-scale Scottish beekeepers. Beachlannair records inspections, harvests and varroa treatments, and helps keepers see which colony needs attention next.
+
+## Main app
+
+- [The hive log](https://woodlandsvilla.github.io/bees-of-scotland-web/apiary): Colony profiles, inspections, diary notes, harvests and varroa treatments.
+- [Season calendar](https://woodlandsvilla.github.io/bees-of-scotland-web/season-calendar): A printable checklist of seasonal jobs, linked to the colony plan.
+- [Printable apiary summary](https://woodlandsvilla.github.io/bees-of-scotland-web/summary): A one-page hive and harvest overview.
+- [Apiary and forage map](https://woodlandsvilla.github.io/bees-of-scotland-web/map): Hive stands, forage sites and local bee sightings.
+- [Voice command cheat sheet](https://woodlandsvilla.github.io/bees-of-scotland-web/voice-help): Phrases for dictating notes and forms in the field.
+
+## Beekeeping guides
+
+- [Beginner's guide](https://woodlandsvilla.github.io/bees-of-scotland-web/guide): Equipment, hive parts and apiary siting.
+- [The colony plan](https://woodlandsvilla.github.io/bees-of-scotland-web/colony-plan): A six-step plan tuned to the local season and forage.
+- [The brood-break method](https://woodlandsvilla.github.io/bees-of-scotland-web/method): Drawn comb, spring splits and two harvests.
+- [Swarm trap mistakes](https://woodlandsvilla.github.io/bees-of-scotland-web/swarm-trap): Practical fixes for catching local swarms.
+- [Beekeeping in Aberdeen](https://woodlandsvilla.github.io/bees-of-scotland-web/beekeeping-aberdeen): North-east seasons, forage and first steps.
+- [Scottish bee species guide](https://woodlandsvilla.github.io/bees-of-scotland-web/bee-interested): Common bees and wasps, with flight periods and conservation status.
+
+## Plans and policies
+
+- [Plans and checkout](https://woodlandsvilla.github.io/bees-of-scotland-web/checkout): Keeper and Apiary plans with a 14-day free start.
+- [Cookie policy](https://woodlandsvilla.github.io/bees-of-scotland-web/cookies): Essential storage and optional visit statistics.
+- [Terms and conditions](https://woodlandsvilla.github.io/bees-of-scotland-web/terms): Access, payments, cancellation and records.
+
+## About
+
+Beachlannair is made for beekeepers who want a simple record that works at the hive and at the kitchen table. It is set up for the traditional counties and shires of Scotland, with seasons and winter targets for each area.
+
+## Copyright
+
+© 2026 Source4Supply.co.uk. All rights reserved. Copyright, database rights and all other intellectual property rights in this website, its content, text, charts, artwork, code, design and brand are owned by Source4Supply.co.uk or licensed to it. The content may not be copied, scraped, resold, republished or redistributed without written permission from Source4Supply.co.uk.
