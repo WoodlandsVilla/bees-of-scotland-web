@@ -1,0 +1,1 @@
+function e(e){let t=document.title,n=!1,r=()=>{n||(n=!0,document.title=t,window.removeEventListener(`afterprint`,r))};document.title=e,window.addEventListener(`afterprint`,r),window.print(),window.setTimeout(r,6e4)}export{e as t};
